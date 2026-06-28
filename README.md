@@ -1,4 +1,4 @@
-# Entitled Logic — Procedural Tile Generator
+# Procedural Tile Generator
 
 A WinForms / .NET 8 application that generates seamlessly-tileable
 64 × 64 pixel tiles for the Entitled Logic overhead map.
